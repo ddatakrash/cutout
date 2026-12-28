@@ -1,0 +1,12 @@
+{
+  "name": "Cutout",
+  "id": "cutout",
+  "api": "1.0.0",
+  "main": "code.js",
+  "editorType": ["figma"],
+  "documentAccess": "dynamic-page",
+  "networkAccess": {
+    "allowedDomains": ["https://ddatakrash.github.io", "https://cdn.jsdelivr.net", "https://huggingface.co", "https://*.huggingface.co", "https://*.hf.co"],
+    "reasoning": "Loads the plugin window and downloads the model once. Images are processed on this computer and are never uploaded."
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "cutout",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Background removal that runs on your own GPU, as a Figma plugin and a web page",
+  "license": "MIT",
+  "scripts": { "test": "node --test" }
+}

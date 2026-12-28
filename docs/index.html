@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cutout: background removal that runs in your browser</title>
+<meta name="description" content="Remove the background of a photo without uploading it. The model runs on your own GPU.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="site" hidden>
+  <h1>Cutout</h1>
+  <p>Drop a photo and get a transparent PNG. The model runs on this computer, so the picture never leaves it.</p>
+  <label id="drop"><input type="file" id="file" accept="image/*"><span>Choose a photo or drop it here</span></label>
+  <figure id="result" hidden>
+    <div id="stage"><img id="after" alt="Photo without background"><img id="before" alt=""></div>
+    <figcaption><label>Compare <input type="range" id="split" min="0" max="100" value="50"></label><a id="save" download>Save PNG</a></figcaption>
+  </figure>
+  <p class="note">The first run downloads the model, which the browser keeps for next time. Also available as a <a href="https://github.com/ddatakrash/cutout">Figma plugin</a>.</p>
+</main>
+<div id="status" role="status" hidden><span id="message"></span><progress id="bar"></progress></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
